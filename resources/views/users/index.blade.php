@@ -38,8 +38,5 @@
     </tr>
     @endforeach
 </table>
-<form method="POST" action="{{ route('account.logout') }}" style="display:inline;">
-        @csrf
-        <button type="submit">Cerrar sesión</button>
-</form>
+
 @endsection

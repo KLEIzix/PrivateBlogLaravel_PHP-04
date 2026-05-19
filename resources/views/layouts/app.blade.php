@@ -192,6 +192,11 @@
                 <a href="{{ route('clients.index') }}"><i class="fa-solid fa-users"></i>Clientes</a>
                 <a href="{{ route('users.index') }}"><i class="fa-solid fa-user"></i>Usuarios</a>
                 <a href="{{ route('rols.index') }}"><i class="fa-solid fa-id-card"></i>Roles</a>
+
+                <form method="POST" action="{{ route('account.logout') }}" style="display:inline;">
+        @csrf
+        <button type="submit">Cerrar sesión</button>
+</form>
             </div>
         </div>
     </nav>
